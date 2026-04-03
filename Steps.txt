@@ -1,0 +1,35 @@
+Guideline to build this:
+
+Project Name:
+Seaborn Bootcamp Data Visualization App
+
+Objective:
+Built a Streamlit web application to visualize the tips dataset using Seaborn and Matplotlib.
+
+Tools Used:
+Python
+Streamlit
+Seaborn
+Matplotlib
+Pandas
+
+Features:
+- Scatter Plot
+- Line Plot
+- Bar Plot
+- Box Plot
+- Violin Plot
+- Count Plot
+- Regression Plot
+- Histogram Plot
+- Strip Plot
+- KDE Plot
+
+What I Learned:
+- How to use Seaborn for multiple chart types
+- How to build a basic Streamlit app
+- How to present dataset insights visually
+- How to organize plots inside reusable functions
+
+Outcome:
+Created a simple interactive visualization app that can be shown as a portfolio project.
